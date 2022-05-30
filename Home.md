@@ -19,7 +19,7 @@ $ npm install react-router-dom
 + eslint
 ```shell
 $ npx eslint --init # eslint 설치
-✔ Ok to proceed? (y) # y
+✔ Ok to proceed? (y)
 ✔ How would you like to use ESLint? · style
 ✔ What type of modules does your project use? · esm
 ✔ Which framework does your project use? · react
