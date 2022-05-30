@@ -5,7 +5,7 @@
 + 프론트엔드를 경험해보지 못한 사람도 이해할 수 있도록 쓰자!
 
 ## 🌈 시작하기
-+ typescript
++ react
 ```shell
 $ npm create vite@latest easytweet -- --template react-ts # vite로 시작하기
 $ npm install
@@ -37,4 +37,8 @@ $ npm i -D prettier
 + SCSS
 ```shell
 npm i -g node-sass
+```
++ typescript
+```shell
+$ npm i -g typescript
 ```
