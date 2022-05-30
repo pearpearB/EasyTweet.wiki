@@ -1,7 +1,9 @@
 🐤 Welcome to the EasyTweet wiki!
 
 ## 🌈 목표
-+ 새로운 라이브러리를 사용해 보자!
++ Typescript 정복!
++ SCSS 정복!
++ Recoil 정복!
 + 프론트엔드를 경험해보지 못한 사람도 이해할 수 있도록 쓰자!
 
 ## 🌈 설치
