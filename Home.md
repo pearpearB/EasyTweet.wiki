@@ -36,9 +36,17 @@ $ npm i -D prettier
 ```
 + SCSS
 ```shell
-npm i -g node-sass
+$ npm i -g node-sass
 ```
 + typescript
 ```shell
 $ npm i -g typescript
+```
++ axis
+```shell
+$ npm i axios
+```
++ json-server
+```shell
+$ npm i json-server
 ```
