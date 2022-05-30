@@ -49,10 +49,9 @@ $ npm i axios
 + json-server
 ```shell
 $ npm i json-server
-$ npx json-server db.json -p 4000 # db는 4000포트로 연결
 ```
 ## 🌈 시작하기
 ```shell
 $ npm run dev # react 시작하기
-$ 
+$ npx json-server db.json -p 4000 # db는 4000포트로 연결
 ```
