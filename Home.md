@@ -4,7 +4,7 @@
 + 새로운 라이브러리를 사용해 보자!
 + 프론트엔드를 경험해보지 못한 사람도 이해할 수 있도록 쓰자!
 
-## 🌈 시작하기
+## 🌈 설치
 + react
 ```shell
 $ npm create vite@latest easytweet -- --template react-ts # vite로 시작하기
@@ -49,4 +49,10 @@ $ npm i axios
 + json-server
 ```shell
 $ npm i json-server
+$ npx json-server db.json -p 4000 # db는 4000포트로 연결
+```
+## 🌈 시작하기
+```shell
+$ npm run dev # react 시작하기
+$ 
 ```
