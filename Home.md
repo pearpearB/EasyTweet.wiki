@@ -39,6 +39,7 @@ $ npm i -D prettier
 + SCSS
 ```shell
 $ npm i -g node-sass
+$ npm i sass --save-dev
 ```
 + typescript
 ```shell
